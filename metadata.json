@@ -1,0 +1,7 @@
+{
+  "name": "Alex AI Assistant",
+  "description": "Futuristic JARVIS-style voice and multimodal AI assistant with live voice, smart tools, memory, and sci-fi UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
